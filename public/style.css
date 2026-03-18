@@ -1,0 +1,74 @@
+
+body{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(50, 145, 113);
+}
+
+div{
+    display: inline-flex;
+    flex-direction: column;
+}
+.logincontainer{
+    margin: 6% auto;
+}
+.registercontainer{
+    margin: 5% auto;
+}
+.dashcontainer{
+    margin: 10% auto;
+    color: beige;
+}
+.login{
+    height: 250px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: beige;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.register{
+    height: 500px;
+    width: 400px;
+    border-radius: 10px;
+    background-color: beige;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+input{
+    height: 50px;
+    border-radius: 5px;
+    border: 2px solid rgb(29, 83, 66);
+    margin-top: 10px;
+}
+button{
+    height: 50px;
+    width: 200px;
+    border-radius: 10px;
+    border: transparent;
+    background-color: rgb(37, 105, 83);
+    color: white;
+    margin: 5% auto;
+}
+.dashexclu{
+    background-color: beige;
+    color: rgb(37, 105, 83);
+}
+button:hover{
+    background-color: rgb(50, 141, 112);
+    color: beige;
+}
+.dashexclu:hover{
+    background-color: rgb(202, 202, 175);
+    color: rgb(26, 73, 58);
+}
+label{
+    color:beige;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 36px;
+    margin: 5% auto;
+}
